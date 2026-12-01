@@ -55,3 +55,11 @@ sys-devel/gcc graphite
 #
 # xmlwriter: Required by PHP_CodeSniffer.
 dev-lang/php curl xmlwriter
+
+# Use dash for /bin/sh to speed up system scripts and Gentoo package builds.
+# Because dash omits interactive features (completion, history, arrays), it has
+# a smaller binary footprint and faster startup time. This lowers fork/exec
+# overhead and memory use for any #!/bin/sh script (init, cron, wrappers), and
+# significantly cuts shell startup time during Portage builds, which invoke
+# /bin/sh thousands of times for configure scripts and Makefiles.
+app-alternatives/sh dash -bash
