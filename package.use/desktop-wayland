@@ -1,0 +1,19 @@
+#
+# Copyright (C) 2022-2026 James Cherti
+# URL: https://github.com/jamescherti/jc-gentoo-portage
+#
+# Distributed under terms of the MIT license.
+#
+
+# Enable Wayland
+*/* wayland
+
+# Enable Wayland support
+app-editors/emacs -X
+
+# Enforce pure Wayland execution by disabling native X11 protocol support and
+# XWayland fallback, reducing the overall dependency footprint.
+gui-libs/vte -X
+
+# Vim
+app-editors/vim -X

@@ -8,7 +8,7 @@
 # Enable global GNOME support to ensure packages compile with appropriate
 # desktop environment hooks (e.g., configuration backends, native
 # notifications...).
-*/* wayland gnome
+*/* gnome
 
 # Prune comic book archive formats from the primary document viewer
 app-text/papers -comics

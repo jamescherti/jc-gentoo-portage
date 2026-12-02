@@ -47,6 +47,10 @@ sys-kernel/zen-sources symlink
 # flag pulls in dev-libs/isl to handle structural loop geometry transformations.
 sys-devel/gcc graphite
 
+# Emacs
+app-editors/emacs tree-sitter dynamic-loading
+sys-devel/gcc jit
+
 # Compression
 */* zlib bzip2 lzma zstd lz4 lzo zip rar
 
